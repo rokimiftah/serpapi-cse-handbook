@@ -1,0 +1,25 @@
+{
+  "name": "serpapi-cse-handbook",
+  "description": "Unofficial Survival Guide for Customer Success Engineers at SerpApi",
+  "type": "module",
+  "scripts": {
+    "dev": "rspress dev",
+    "build": "rspress build",
+    "preview": "rspress preview"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "serpapi": "^2.2.1"
+  },
+  "devDependencies": {
+    "@rspress/plugin-preview": "^1.47.0",
+    "rspress": "^1.47.0"
+  },
+  "overrides": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "trustedDependencies": [
+    "core-js"
+  ]
+}

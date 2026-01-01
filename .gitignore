@@ -1,0 +1,8 @@
+# Dependencies
+node_modules/
+
+# Build output
+doc_build/
+
+# Environment
+.env
